@@ -1,16 +1,14 @@
-# Rigel
-
 ### Conectarse a Rigel
 
 Para conectarnos a Rigel, lo primero es estar conectados a la VPN de la UPV. Cómo hacerlo está explicado en el siguiente enlace para diferentes sistemas operativos: https://www.upv.es/contenidos/INFOACCESO/infoweb/infoacceso/dat/697481normalc.html
 
 Con la VPN activa, debemos establecer una conexión _ssh_ con Rigel. La forma de hacerlo varía según el sistema operativo que estemos usando:
 
-- Linux: Ya que Rigel opera con Linux, este sistema operativo ofrece la forma más sencilla de conectarse. Tan solo tenemos que abrir una Terminal de comando y escribir: **ssh _usuario_@rigel.cc.upv.es**. A continuación nos pedirá nuestra contraseña, que será la misma que para la Intranet de la UPV. Cuando la tecleemos no aparecerá nada en pantalla, pero se estará escribiendo. Pulsamos Intro y conectaremos con Rigel.
+- Linux: Ya que Rigel opera con Linux, este sistema operativo ofrece la forma más sencilla de conectarse. Tan solo tenemos que abrir una Terminal de comando y escribir: `ssh usuario@rigel.cc.upv.es`. A continuación nos pedirá nuestra contraseña, que será la misma que para la Intranet de la UPV. Cuando la tecleemos no aparecerá nada en pantalla, pero se estará escribiendo. Pulsamos Intro y conectaremos con Rigel.
 
 - Windows: El programa **Putty** se utiliza para conectarse a través de protocolos ssh. Visitar su web para aprender a instalarlo y usarlo. https://www.putty.org/ 
 
-- Mac: ¿? 
+- Mac: La conexión se establece de la misma forma que con Linux.
 
 ### Uso de Rigel
 
@@ -63,7 +61,7 @@ En las primeras líneas podemos escribir comentarios que describan de forma senc
 
 Para ver más opciones que se le pueden pasar al comando _qsub_, recomiendo el siguiente enlace: http://www.softpanorama.org/HPC/Grid_engine/sge_submit_scripts.shtml.
 
-### Problemas de verisones: instalando conda
+### Problemas de versiones: instalando conda
 
 Cuando trabajamos en este tipo de clusters de computación, solemos encontrarnos siempre con el mismo problema: las versiones de los programas que uiliza están anticuadas, no son las que necesitamos o directamente no tiene instalado lo que necesitamos. Para arreglar esto podemos crear un entorno (environment) de trabajo que tenga instalado justo lo que nos hace falta. En mi caso, por ejemplo, la versión de Python instalada en Rigel es demasiado antigua. La mejor solución que he encontrado es instalar **miniconda**, una versión simplificada de **conda**, un gestor de entornos que nos facilita mucho su creación y gestión. Una vez instalado miniconda podemos instalar más paquetes otros paquetes que vienen por defecto en conda de forma rápida y sencilla. Para instalar miniconda, nos situamos en nuestro directorio de usuario de _home_ y escribrimos los siguientes comandos en la Terminal:
 

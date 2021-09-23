@@ -79,4 +79,4 @@ Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los 
 
 Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
 
-[[/images/KRDC.png|ALT TEXT]]
+[[/images/KRDC.png]]

@@ -83,4 +83,10 @@ Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
 
 En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_ususario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en Gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
 
-[[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]
+[[https://github.com/LofNaDI/Tutorials/blob/main/images/cuadro_opciones.png]]
+
+Nos aseguramos de tener la **distribución de teclado** en español. Podemos dejar el resto de configuraciones como vienen. Aceptamos, introducimos la contraseña de Gecko y entraremos a nuestro Escritorio Remoto. Si no funciona, debemos estar seguros de encontrarnos en la red de la UPV o en la VPN de la UPV, al igual que pasaba con la conexión SSH. Una vez dentro podemos manejar el ordenador con normalidad. 
+
+### **Para dejar programas corriendo sin tener que estar conectados, tan solo debemos cerrar la aplicación KRDC sin cerrar la sesión. Así, la próxima vez que entremos lo tendremos todo tal cuál lo dejamos.**
+
+### **Es importante recordar que cuando no dejemos ningún programa abierto en Gecko debemos cerrar la sesión para desconectarnos. De esta manera se podrá realizar un mejor mantenimiento del sistema.**

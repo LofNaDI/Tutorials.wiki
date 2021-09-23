@@ -80,3 +80,7 @@ Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los 
 Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
 
 [[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]
+
+En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_ususario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en Gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
+
+[[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]

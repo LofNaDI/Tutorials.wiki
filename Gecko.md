@@ -1,4 +1,4 @@
-# GECKO
+# GECKO por conexión SSH
 
 ## Conectarse
 
@@ -63,11 +63,11 @@ Para profundizar más en este programa: https://github.com/tmux/tmux/wiki
 
 ***
 
-## Conexión vía RDP (Remote Desktop Protocol)
+# GECKO por conexión RDP (Remote Desktop Protocol)
 
-Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo.
+Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
 
-### Instalar KRDC
+## Instalar KRDC
 
 Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los sistemas operativos. Existen otros progrmas para este fin que funcionan de forma similar. Si sabes usar uno, sabes usarlos todos. Para instalarlo:
 
@@ -75,7 +75,7 @@ Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los 
 * Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
 * MacOS: Similar a Linux o Windows.
 
-###  Entrar a Gecko
+##  Entrar a Gecko
 
 Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
 

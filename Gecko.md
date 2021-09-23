@@ -27,7 +27,7 @@ Todo lo que haga un usuario (subir archivos, correr programas, etc) debe hacerlo
 
 En nuestra primera conexión conviene realizar unos ajustes en nuestro directorio personal.
 
-### 1. Cambiar nuestra contraseña:
+### 1. Cambiar nuestra contraseña
 
 Es conveniente cambiar la contraseña que se nos asigna por defecto. Para esto usamos el comando `passwd`, que nos pedirá nuestra contraseña actual y la nueva que queremos tener. Al teclear las contraseñas no aparecerá nada en pantalla, pero quedará registrado todo lo que tecleemos, igual que al usar la contraseña para establecer la conexión SSH.
 
@@ -60,3 +60,23 @@ Para iniciar una sesión utilizamos el comando `tmux`. Abajo nos aparecerán las
 Para desconectarnos de Gecko sin que se detengan los programas lanzados en _tmux_, pulsamos las teclas *Ctrl+B*, soltamos, y pulsamos _D_. Esto dejará la sesión de _tmux_ corriendo incluso cuando cortemos la conexión SSH. Para recuperar la sesión la próxima vez que entremos, usamos el comando `tmux attach`.
 
 Para profundizar más en este programa: https://github.com/tmux/tmux/wiki
+
+***
+
+## Conexión vía RDP (Remote Desktop Protocol)
+
+Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo.
+
+### Instalar KRDC
+
+Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los sistemas operativos. Existen otros progrmas para este fin que funcionan de forma similar. Si sabes usar uno, sabes usarlos todos. Para instalarlo:
+
+* Linux (Ubuntu): Podemos buscarlo en la app-store preinstalada por defecto _Ubuntu Software_ e instalarlo. También podemos hacerlo a través de la Terminal con el comando `sudo apt-get update` seguido del comando `sudo apt install krdc`. Ya deberíamos tenerlo en nuestra lista de aplicaciones. (Nota: Es posible que el icono no se muestre correctamente y aparezca el icono por defecto de aplicaciones. No es problema, el programa funciona bien igualmente.)
+* Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
+* MacOS: Similar a Linux o Windows.
+
+###  Usar KRDC
+
+Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
+
+![No se carga](/home/juan/Escritorio/Rigel/tablas/KRDC.png)

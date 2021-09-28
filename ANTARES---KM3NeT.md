@@ -49,7 +49,7 @@ El contenedor con el software se encuentra en CCLyon, y es el siguiente: `/sps/k
 
 Uno de los programas más útiles que tenemos dentro del contenedor es uno que nos permite visualizar en la terminal los ficheros _i3_. Si ponemos en la terminal `dataio-shovel <path/to/file/file-name>.i3`, se nor abrirá el fichero en la terminal. Aquí podemos ver cómo está organizada la información.
 
-![Visión de un fichero i3](./i3-file.png)
+![Visión de un fichero i3](https://github.com/LofNaDI/Tutorials/blob/main/images/i3-file.png)
 
 Los datos se almacenan en _frames_, que pueden ser de distintos tipos. Para movernos a través de los _frames_ podemos usar las teclas derecha e izquierda del teclado. Dentro de cada _frame_ puede haber una o más variables, de las que se muestra su nombre, su tipo y su tamaño. Para movernos a través de las variables usamos las teclas arriba y abajo del teclado. Para visualizar el contenido de una variable pulsamos la tecla _X_. Se nos mostrará el contenido de la variable en formato XML. Para volver a la pantalla anterior usamos la tecla _Q_. Para salir de este programa, pulsamos otra vez la tecla _Q_.
 

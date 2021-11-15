@@ -12,11 +12,11 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
  1) The first step is to **create your GitHub account**. Do it by going to [GitHub web](https://github.com/) and signing up. Your user account is your identity on GitHub and your user can be a member of any organization. 
 
- 2) **Verify your email address** after signing up for a new account, or when you add a new email address to your actual account (required). You couldn’t do anything without it.
+ 2) **Verify your email address** after signing up for a new account, or when you add a new email address to your account (required). You won’t can anything without it.
 
  3) **Configure two-factor authentication** (highly recommended). Get more info about it [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-)
 
-4) **Set up Git**: Before starting using GitHub, you’ll need to download, install and **configure Git and GitHub CLI**. The latest is to use GitHub from the command line (highly recommended). More details about [GitHub CLI](https://docs.github.com/en/github-cli/github-cli/about-github-cli).
+4) **Set up Git**: Before using GitHub, you’ll need to download, install and **configure Git and GitHub CLI**. The latest is to use GitHub from the command line (highly recommended). More details about [GitHub CLI](https://docs.github.com/en/github-cli/github-cli/about-github-cli).
 
       i.	Download and install the latest version of Git.
 
@@ -40,7 +40,7 @@ To **store your projects** on GitHub, you’ll need to create a repo for them to
 
 There are different ways to create a repo. In this section, you’ll learn how to do it by using a **web browser**:
 
-1)	Sing in and then from your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
+1)	Sing in and then on your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
 
 ![Git_1](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_1.jpg)
            
@@ -48,7 +48,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![Git_2](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_2.jpg)
  
-3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description if you want or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
+3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
 ![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
 
@@ -87,7 +87,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 `git push `>> To transfer your changes from the local repo to the remote repo, overwriting the master branch.
 
-`git push 'branch_name' `>> To transfer your changes from the local repo to the remote repo, only write the changes made on your own branch without affecting the master branch. It´s a good way to keep safe the original project from possible mistakes.
+`git push 'branch_name' `>> To transfer your changes from the local repo to the remote repo. Specifying the branch name only writes the changes made on that branch, without affecting the master branch. It´s a good way to keep safe the original project from possible mistakes.
 
 
 

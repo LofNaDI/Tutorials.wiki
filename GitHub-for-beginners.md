@@ -1,0 +1,55 @@
+# Git and GitHub tutorial for beginners #
+## What is? ## 
+
+GitHub is a web-based interface that uses Git, an open-source **version control software** that lets multiple people make separate changes to web pages or any project at the same time. With GitHub, developers can **build code, track changes**, and **innovate solutions** to problems that might arise during the project development process simultaneously.
+
+Using GitHub can be very helpful because you can **recover all the versions** of your project that you have been storing and/or **check all the modifications** that you have been recording during the development of your project, and much more.
+
+Saving your project with GitHub you’ll **store your projects** in a web browser as **a security-safe copy** (“back up”) which you’ll have access to it from anywhere and anytime. So, you’ll never lose the whole project.
+
+
+## Get started ## 
+
+ 1) The first step is to **create your GitHub account**. Do it by going to [GitHub web](https://github.com/) and signing up. Your user account is your identity on GitHub and your user can be a member of any organization. 
+
+ 2) **Verify your email address** after signing up for a new account, or when you add a new email address to your actual account (required). You couldn’t do anything without it.
+
+ 3) **Configure two-factor authentication** (highly recommended). Get more info about it [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-)
+
+4) **Set up Git**: Before starting using GitHub, you’ll need to download, install and **configure Git and GitHub CLI**. The latest is to use GitHub from the command line (highly recommended). More details about [GitHub CLI](https://docs.github.com/en/github-cli/github-cli/about-github-cli).
+
+      i.	Download and install the latest version of Git.
+
+     ii.	Set your username in Git.
+
+    iii.	Set your commit email address in Git.
+
+
+## Common terms ##
+
+-	**Repository** (“repo”): a folder in which all files of a project and their versions histories are stored
+-	**Branch**: a workspace in which you can make changes that WON’T affect the live site.
+-	**Commit changes**: a saved record of a change made to a file within the repo
+-	**Pull request**: the way to ask for changes made to a branch to be merged into another branch that also allows for multiple users to see, discuss and review work being done.
+-	**Merge**: After a pull request is approved, the commit will be pulled in from one branch to another and, deployed on the live site.
+-	**Issues**: how work is tracked when using git. Issues allow users to report new tasks and content fixes, as well as allows users to track progress on a project board from beginning to end of a specific project.
+
+## Creating a GitHub repository ##
+
+To **store your projects** on GitHub, you’ll need to create a repo for them to live. You can create **public** (open-source projects) or **private repositories**. If you create a public repository, you should include a **license file** that determines how you want your project to be shared with the GitHub community.
+
+There are different ways to create a repo. In this section, you’ll learn how to do it by using a **web browser**:
+
+1)	Sing in and then from your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
+
+
+![x](file:///C:/Users/silvi/OneDrive/Escritorio/repo_1.jpg)
+                 
+2)	It’ll send you to the repository's main page where you could find all the repositories that you’ll create. From here, you should click on the green bottom **“New”**. 
+ 
+3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description if you want or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
+
+ 
+
+
+

@@ -43,13 +43,24 @@ There are different ways to create a repo. In this section, you’ll learn how t
 1)	Sing in and then from your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
 
 
-![x](file:///C:/Users/silvi/OneDrive/Escritorio/repo_1.jpg)
+
                  
 2)	It’ll send you to the repository's main page where you could find all the repositories that you’ll create. From here, you should click on the green bottom **“New”**. 
  
+
+
+
 3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description if you want or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
  
+
+
+
+## GitHub diagram: workflow and commonly used commands ## 
+
+![diagram](https://res.cloudinary.com/practicaldev/image/fetch/s--M_fHUEqA--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/128hsgntnsu9bww0y8sz.png)
+
+**Figure 1**: shows a simple project workflow and the commands that help you move from one step to the next using Git and GitHub. Figure extracted from https://dev.to/mollynem/git-github--workflow-fundamentals-5496
 
 
 

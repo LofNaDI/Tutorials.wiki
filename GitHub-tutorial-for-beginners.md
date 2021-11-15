@@ -40,17 +40,37 @@ To **store your projects** on GitHub, you’ll need to create a repo for them to
 
 There are different ways to create a repo. In this section, you’ll learn how to do it by using a **web browser**:
 
-1)	Sing in and then on your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
+1) Sing in and then on your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
 
 ![Git_1](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_1.jpg)
            
-2)	It’ll send you to the repository's main page where you could find all the repositories that you’ll create. From here, you should click on the green bottom **“New”**. 
+2) It’ll send you to the repository's main page where you could find all the repositories that you’ll create. From here, you should click on the green bottom **“New”**. 
 
 ![Git_2](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_2.jpg)
  
-3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
+3) From this window, you could set the configuration of your new repository. Type a short name (e.g.'myfirstrepo') and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
-![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
+![repo_3.1](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.1.jpg)
+4) Before star using the command line you should copy the remote repository URL. It will appear after you create the repository.
+
+![Copy_URL](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
+
+5) Now, let's link the remote repository (e.g. 'myfirstrepo') with your local machine. First, pick a working directory (e.g. Git_repo folder) and **open the Git Bash console** to star using the command lines. 
+
+![WDirectory](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_4.jpg)
+
+6) Once you have open the console, you'll need to create a empty local repository as the following example. **Use the same repo name** that you called it to create the remote repository. 
+
+![Init](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_5.jpg)
+
+7) Then, **move into the local** repository and **create a file** to store in it (e.g README.md). After that you'll can **add this change to your remote repository following the command lines as in the example. First **add changes** to the staging area and **commit changes**. 
+
+![add_commit](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_6.jpg) 
+
+8) **Before pushing** the commit for first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo URL (that you copied after create the repo) using command as in the example. Once you have done that you'll be ready to push the first commit, and be done.
+
+![Push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
+
 
 ## GitHub diagram: workflow and commonly used commands  
 

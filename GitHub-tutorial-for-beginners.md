@@ -42,19 +42,15 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 1)	Sing in and then from your user main page (e.g. github.com/username), you have to click on **"repositories"**. 
 
-
-
-                 
+![Git_1](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_1.jpg)
+           
 2)	It’ll send you to the repository's main page where you could find all the repositories that you’ll create. From here, you should click on the green bottom **“New”**. 
+
+![Git_2](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_2.jpg)
  
-
-
-
 3)	From this window, you could set the configuration of your new repository. Type a short name and choose repository visibility. Also, you can add a tiny description if you want or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
- 
-
-
+![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
 
 ## GitHub diagram: workflow and commonly used commands ## 
 

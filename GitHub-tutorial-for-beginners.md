@@ -1,5 +1,5 @@
-# Git and GitHub tutorial for beginners #
-## What is? ## 
+# Git and GitHub tutorial for beginners 
+## What is?  
 
 GitHub is a web-based interface that uses Git, an open-source **version control software** that lets multiple people make separate changes to web pages or any project at the same time. With GitHub, developers can **build code, track changes**, and **innovate solutions** to problems that might arise during the project development process simultaneously.
 
@@ -8,7 +8,7 @@ Using GitHub can be very helpful because you can **recover all the versions** of
 Saving your project with GitHub you’ll **store your projects** in a web browser as **a security-safe copy** (“back up”) which you’ll have access to it from anywhere and anytime. So, you’ll never lose the whole project.
 
 
-## Get started ## 
+## Get started 
 
  1) The first step is to **create your GitHub account**. Do it by going to [GitHub web](https://github.com/) and signing up. Your user account is your identity on GitHub and your user can be a member of any organization. 
 
@@ -25,7 +25,7 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
     iii.	Set your commit email address in Git.
 
 
-## Common terms ##
+## Common terms 
 
 -	**Repository** (“repo”): a folder in which all files of a project and their versions histories are stored
 -	**Branch**: a workspace in which you can make changes that WON’T affect the live site.
@@ -34,7 +34,7 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 -	**Merge**: After a pull request is approved, the commit will be pulled in from one branch to another and, deployed on the live site.
 -	**Issues**: how work is tracked when using git. Issues allow users to report new tasks and content fixes, as well as allows users to track progress on a project board from beginning to end of a specific project.
 
-## Creating a GitHub repository ##
+## Creating a GitHub repository 
 
 To **store your projects** on GitHub, you’ll need to create a repo for them to live. You can create **public** (open-source projects) or **private repositories**. If you create a public repository, you should include a **license file** that determines how you want your project to be shared with the GitHub community.
 
@@ -52,11 +52,43 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
 
-## GitHub diagram: workflow and commonly used commands ## 
+## GitHub diagram: workflow and commonly used commands  
 
 ![diagram](https://res.cloudinary.com/practicaldev/image/fetch/s--M_fHUEqA--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/128hsgntnsu9bww0y8sz.png)
 
 **Figure 1**: shows a simple project workflow and the commands that help you move from one step to the next using Git and GitHub. Figure extracted from https://dev.to/mollynem/git-github--workflow-fundamentals-5496
+
+## Some basic Git commands 
+###### Help commands
+
+`git --help -a ` or `git -h -a `>> Displays the basic command lines with small descriptions.
+
+`git help <command> `>> To read more about a specific command.
+
+###### Main commands
+
+`git clone 'URL/SSH'`>> Clone a repository into a new directory (local machine).
+
+`git pull`>> To fetch and integrate the latest changes from the remote repository to the local repository.
+
+`git pull origin master`>> Pull down from the remote repository to make sure you have up-to-date information.
+
+`git checkout `>> Switch branches or restore working tree files.
+
+`git checkout -b 'new_branch_name'`>> Create your own branch (if you are working on a group project)
+
+`git status`>> Shows the working tree status. Run it before you use git add to confirm that your modified files have been added to the staging area. It will appear in green color if they are added. Otherwise, it will appear in red color and you should try to add them again. 
+
+`git add 'file_name' `>> To add file contents from the working directory to the staging area or the working tree.
+
+`git add * `>> To add all the local repo changes from the working directory to the working tree.
+
+`git commit -m "comment"`>> Record the local repo changes to the repository
+
+`git push `>> To transfer your changes from the local repo to the remote repo, overwriting the master branch.
+
+`git push 'branch_name' `>> To transfer your changes from the local repo to the remote repo, only write the changes made on your own branch without affecting the master branch. It´s a good way to keep safe the original project from possible mistakes.
+
 
 
 

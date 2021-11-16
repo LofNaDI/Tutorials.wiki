@@ -7,7 +7,6 @@ Using GitHub can be very helpful because you can **recover all the versions** of
 
 Saving your project with GitHub you’ll **store your projects** in a web browser as **a security-safe copy** (“back up”) which you’ll have access to it from anywhere and anytime. So, you’ll never lose the whole project.
 
-
 ## Get started 
 
  1) The first step is to **create your GitHub account**. Do it by going to [GitHub web](https://github.com/) and signing up. Your user account is your identity on GitHub and your user can be a member of any organization. 
@@ -71,7 +70,6 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![Push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
 
-
 ## GitHub diagram: workflow and commonly used commands  
 
 ![diagram](https://res.cloudinary.com/practicaldev/image/fetch/s--M_fHUEqA--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/128hsgntnsu9bww0y8sz.png)
@@ -90,7 +88,7 @@ When you do a fork that means you'll be doing a copy of a repository in which yo
 3) Select where you'll want to paste that repo (your user or organization account)
 4) Wait until the end of the process and check that you'll be done.
 
-## Some basic Git commands 
+## Main Git commands 
 ###### Help commands
 
 `git --help -a ` or `git -h -a `>> Displays the basic command lines with small descriptions.
@@ -120,7 +118,3 @@ When you do a fork that means you'll be doing a copy of a repository in which yo
 `git push `>> To transfer your changes from the local repo to the remote repo, overwriting the master branch.
 
 `git push 'branch_name' `>> To transfer your changes from the local repo to the remote repo. Specifying the branch name only writes the changes made on that branch, without affecting the master branch. It´s a good way to keep safe the original project from possible mistakes.
-
-
-
-

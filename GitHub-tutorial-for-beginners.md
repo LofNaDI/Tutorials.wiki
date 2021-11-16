@@ -51,7 +51,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 3) From this window, you could set the configuration of your new repository. Type a short name (e.g.'myfirstrepo') and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
 ![repo_3.1](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.1.jpg)
-4) Before star using the command line you should copy the remote repository URL. It will appear after you create the repository.
+4) Before starting using the command line, you should copy the remote repository URL. It will appear after you create the repository.
 
 ![Copy_URL](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
 

@@ -1,5 +1,5 @@
 # Git and GitHub tutorial for beginners 
-## What is?  
+## What is Git?  
 
 GitHub is a web-based interface that uses Git, an open-source **version control software** that lets multiple people make separate changes to web pages or any project at the same time. With GitHub, developers can **build code, track changes**, and **innovate solutions** to problems that might arise during the project development process simultaneously.
 

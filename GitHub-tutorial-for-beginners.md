@@ -78,6 +78,18 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 **Figure 1**: shows a simple project workflow and the commands that help you move from one step to the next using Git and GitHub. Figure extracted from https://dev.to/mollynem/git-github--workflow-fundamentals-5496
 
+## Fork
+
+When you do a fork that means you'll be doing a copy of a repository in which you are interested. Forking a repo allows you to experiment without affecting the original project. Commonly, they are used to propose changes to someone's project or to use someonés project as an initial point for your own project/.idea
+
+1) Choose a repo to fork and go to the repo home page.
+2) Look for the fork button (on the right upper corner) and press there.
+
+![fork](https://github.com/LofNaDI/Tutorials/blob/main/images/fork_1.jpg)
+
+3) Select where you'll want to paste that repo (your user or organization account)
+4) Wait until the end of the process and check that you'll be done.
+
 ## Some basic Git commands 
 ###### Help commands
 

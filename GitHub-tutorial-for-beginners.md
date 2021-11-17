@@ -82,8 +82,6 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 5) Now, let's link the remote repository (e.g. 'myfirstrepo') with your local machine. First, pick a working directory (e.g. Git_repo folder) and **open the Git Bash console** to start using the command lines. 
 
-![WDirectory](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_4.jpg)
-
 6) Once you have opened the console, you'll need to create an empty local repository as the following example. **Use the same repo name** that you called it to create the remote repository. 
 
 ![Init](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_5.jpg)

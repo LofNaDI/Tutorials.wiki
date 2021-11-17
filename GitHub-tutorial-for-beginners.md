@@ -13,15 +13,41 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
  2) **Verify your email address** after signing up for a new account, or when you add a new email address to your account (required). You won’t can anything without it.
 
+   i. In the upper-right corner of any page, click your profile photo, then click **Settings** (above **sing out**).
+
+   ii. In the left sidebar, click **Emails**.Then, in **"Add email address"**, type your email address and click **Add**.
+
+   iii. Verify your email address. Under your email address, click **Resend verification email**.
+
+   iv. GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner.
+
  3) **Configure two-factor authentication** (highly recommended). Get more info about it [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-)
 
-4) **Set up Git**: Before using GitHub, you’ll need to download, install and **configure Git and GitHub CLI**. The latest is to use GitHub from the command line (highly recommended). More details about [GitHub CLI](https://docs.github.com/en/github-cli/github-cli/about-github-cli).
+ 4) Password/ token acces or SSH protocol......
 
-      i.	Download and install the latest version of Git.
+## Set up Git
+Before using GitHub, you’ll need to download, install, and **configure Git**. 
 
-     ii.	Set your username in Git.
+i. [Download](https://git-scm.com/downloads) and install the latest version of Git. Follow the web instructions depending on the OS that you are using on your local computer.
 
-    iii.	Set your commit email address in Git.
+ii. Set your username in Git. This part is equal for Mac, Windows, and Linux 
+
+   1) Open **Git Bash** console.
+
+   2) Set a Git **username**: `git config user.name _username_ ` or `git config --global user.name _username_ ` (e.g. `git config user.name Mery) ` . The first option is to set the user name for **a single repository** and the second option is to set the user name for **each repository on your computer**.
+
+   3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
+
+You'll have to use the same commands on the Git Bash console to configure **your email** and **your password/token** (Windows requirement):  `git config --global user.email "email@example.com" `. Before do that you should complete the next point.
+
+iii. Set your commit **email address in Git**. This part is equal for Mac, Windows, and Linux 
+
+   1) In the upper-right corner of any page, click your profile photo, then click **Settings** (above *sing out*).
+
+   2) In the left sidebar, click **Emails**.Then, in **"Add email address"**, type your email address and click **Add**.
+
+   3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
+
 
 
 ## Common terms 
@@ -54,19 +80,19 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![Copy_URL](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
 
-5) Now, let's link the remote repository (e.g. 'myfirstrepo') with your local machine. First, pick a working directory (e.g. Git_repo folder) and **open the Git Bash console** to star using the command lines. 
+5) Now, let's link the remote repository (e.g. 'myfirstrepo') with your local machine. First, pick a working directory (e.g. Git_repo folder) and **open the Git Bash console** to start using the command lines. 
 
 ![WDirectory](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_4.jpg)
 
-6) Once you have open the console, you'll need to create a empty local repository as the following example. **Use the same repo name** that you called it to create the remote repository. 
+6) Once you have opened the console, you'll need to create an empty local repository as the following example. **Use the same repo name** that you called it to create the remote repository. 
 
 ![Init](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_5.jpg)
 
-7) Then, **move into the local** repository and **create a file** to store in it (e.g README.md). After that you'll can **add this change to your remote repository following the command lines as in the example. First **add changes** to the staging area and **commit changes**. 
+7) Then, **move into the local** repository and **create a file** to store in it (e.g README.md). After that, you'll can **add this change to your remote repository following the command lines as in the example. First **add changes** to the staging area and **commit changes**. 
 
 ![add_commit](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_6.jpg) 
 
-8) **Before pushing** the commit for first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo URL (that you copied after create the repo) using command as in the example. Once you have done that you'll be ready to push the first commit, and be done.
+8) **Before pushing** the commit for the first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo URL (that you copied after creating the repo) using the command as in the example. Once you have done that you'll be ready to push the first commit and be done.
 
 ![Push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
 
@@ -81,7 +107,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 When you do a fork that means you'll be doing a copy of a repository in which you are interested. Forking a repo allows you to experiment without affecting the original project. Commonly, they are used to propose changes to someone's project or to use someonés project as an initial point for your own project/.idea
 
 1) Choose a repo to fork and go to the repo home page.
-2) Look for the fork button (on the right upper corner) and press there.
+2) Look for the fork button (on the upper-right corner) and press there.
 
 ![fork](https://github.com/LofNaDI/Tutorials/blob/main/images/fork_1.jpg)
 

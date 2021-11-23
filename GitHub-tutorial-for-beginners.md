@@ -15,7 +15,7 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
    i. In the upper-right corner of any page, click your profile photo, then click **Settings** (above **sing out**).
 
-   ii. In the left sidebar, click **Emails**.Then, in **"Add email address"**, type your email address and click **Add**.
+   ii. In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
 
    iii. Verify your email address. Under your email address, click **Resend verification email**.
 
@@ -23,7 +23,19 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
  3) **Configure two-factor authentication** (highly recommended). Get more info about it [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-)
 
- 4) Password/ token acces or SSH protocol......
+ 4) Create and add an **SSH Key**. 
+  
+    i. To create it open Git Bash and follow the example.
+
+![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto.jpg)
+
+    ii. Finally to add it, go to your GitHub account and open the settings section. Click on SSH and GPG keys
+
+![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto1.jpg)
+
+
+
+
 
 ## Set up Git
 Before using GitHub, you’ll need to download, install, and **configure Git**. 

@@ -50,13 +50,13 @@ ii. Set your username in Git. This part is equal for Mac, Windows, and Linux
 
    3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
 
-You'll have to use the same commands on the Git Bash console to configure **your email** and **your password/token** (Windows requirement):  `git config --global user.email "email@example.com" `. Before do that you should complete the next point.
+You'll have to use the same commands on the Git Bash console to configure **your email** and **your password/token** (Windows requirement):  `git config --global user.email "email@example.com" `. Before doing that you should complete the next point.
 
 iii. Set your commit **email address in Git**. This part is equal for Mac, Windows, and Linux 
 
    1) In the upper-right corner of any page, click your profile photo, then click **Settings** (above *sing out*).
 
-   2) In the left sidebar, click **Emails**.Then, in **"Add email address"**, type your email address and click **Add**.
+   2) In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
 
    3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
 
@@ -87,24 +87,24 @@ There are different ways to create a repo. In this section, you’ll learn how t
  
 3) From this window, you could set the configuration of your new repository. Type a short name (e.g.'myfirstrepo') and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
-![repo_3.1](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.1.jpg)
+![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
 4) Before starting using the command line, you should copy the remote repository SSH or HTTP. It will appear after you create the repository.
 
-![Copy_URL](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
+![copy_ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
 
 5) Now, let's link the remote repository (e.g. 'myfirstrepo') with your local machine. First, pick a working directory (e.g. Git_repo folder) and **open the Git Bash console** to start using the command lines. 
 
 6) Once you have opened the console, you'll need to create an empty local repository as the following example. **Use the same repo name** that you called it to create the remote repository. 
 
-![Init](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_5.jpg)
+![init](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_5.jpg)
 
 7) Then, **move into the local** repository and **create a file** to store in it (e.g README.md). After that, you'll can **add this change to your remote repository following the command lines as in the example. First **add changes** to the staging area and **commit changes**. 
 
-![add_commit](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_6.jpg) 
+![add_commit](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_6.jpg)
 
 8) **Before pushing** the commit for the first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo SSH or URL (that you copied after creating the repo) using the command as in the example. Once you have done that you'll be ready to push the first commit and be done.
 
-![Push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
+![push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
 
 ## GitHub diagram: workflow and commonly used commands  
 

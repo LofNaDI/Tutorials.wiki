@@ -88,7 +88,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 3) From this window, you could set the configuration of your new repository. Type a short name (e.g.'myfirstrepo') and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
 ![repo_3.1](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.1.jpg)
-4) Before starting using the command line, you should copy the remote repository URL. It will appear after you create the repository.
+4) Before starting using the command line, you should copy the remote repository SSH or HTTP. It will appear after you create the repository.
 
 ![Copy_URL](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
 
@@ -102,7 +102,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![add_commit](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_6.jpg) 
 
-8) **Before pushing** the commit for the first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo URL (that you copied after creating the repo) using the command as in the example. Once you have done that you'll be ready to push the first commit and be done.
+8) **Before pushing** the commit for the first time, you'll need to set the proper branch ('main') and configure the link between your local and remote repo. To do this you'll paste the repo SSH or URL (that you copied after creating the repo) using the command as in the example. Once you have done that you'll be ready to push the first commit and be done.
 
 ![Push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
 

@@ -11,15 +11,15 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
  1) The first step is to **create your GitHub account**. Do it by going to [GitHub web](https://github.com/) and signing up. Your user account is your identity on GitHub and your user can be a member of any organization. 
 
- 2) **Verify your email address** after signing up for a new account, or when you add a new email address to your account (required). You won’t can anything without it.
+ 2) **Verify your email address** after signing up for a new account, or when you add a new email address to your account (required). You won’t be able to do anything without it.
 
-   i. In the upper-right corner of any page, click your profile photo, then click **Settings** (above **sing out**).
+    i. In the upper-right corner of any page, click your profile photo, then click **Settings** (above **sing out**).
 
-   ii. In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
+    ii. In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
 
-   iii. Verify your email address. Under your email address, click **Resend verification email**.
+    iii. Verify your email address. Under your email address, click **Resend verification email**.
 
-   iv. GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner.
+    iv. GitHub will send you an email with a link in it. After you click that link, you'll be taken to your GitHub dashboard and see a confirmation banner.
 
  3) **Configure two-factor authentication** (highly recommended). Get more info about it [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-)
 

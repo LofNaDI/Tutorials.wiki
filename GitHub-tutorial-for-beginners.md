@@ -29,7 +29,9 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
 ![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto.jpg)
 
-    ii. Finally to add it, go to your GitHub account and open the settings section. Click on SSH and GPG keys, then follow the next steps.
+
+
+   ii. Finally to add it, go to your GitHub account and open the settings section. Click on SSH and GPG keys, then follow the next steps.
 
 ![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto1.jpg)
 
@@ -40,26 +42,25 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 ## Set up Git
 Before using GitHub, you’ll need to download, install, and **configure Git**. 
 
-i. [Download](https://git-scm.com/downloads) and install the latest version of Git. Follow the web instructions depending on the OS that you are using on your local computer.
+  1) [Download](https://git-scm.com/downloads) and install the latest version of Git. Follow the web instructions depending on the OS that you are using on your local computer.
 
-ii. Set your username in Git. This part is equal for Mac, Windows, and Linux 
+  2) Set your username in Git. This part is equal for Mac, Windows, and Linux 
 
-   1) Open **Git Bash** console.
+     i. Open **Git Bash** console.
 
-   2) Set a Git **username**: `git config user.name _username_ ` or `git config --global user.name _username_ ` (e.g. `git config user.name Mery) ` . The first option is to set the user name for **a single repository** and the second option is to set the user name for **each repository on your computer**.
+     ii. Set a Git **username**: `git config user.name _username_ ` or `git config --global user.name _username_ ` (e.g. `git config user.name Mery) ` . The first option is to set the user name for **a single repository** and the second option is to set the user name for **each repository on your computer**.
 
-   3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
+     iii. Check that is done using the following command: `git config user.name ` or  `git config --list `.
 
 You'll have to use the same commands on the Git Bash console to configure **your email** and **your password/token** (Windows requirement):  `git config --global user.email "email@example.com" `. Before doing that you should complete the next point.
 
-iii. Set your commit **email address in Git**. This part is equal for Mac, Windows, and Linux 
+ 3) Set your commit **email address in Git**. This part is equal for Mac, Windows, and Linux 
 
-   1) In the upper-right corner of any page, click your profile photo, then click **Settings** (above *sing out*).
+    i. In the upper-right corner of any page, click your profile photo, then click **Settings** (above *sing out*).
 
-   2) In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
+    ii. In the left sidebar, click **Emails**. Then, in **"Add email address"**, type your email address and click **Add**.
 
-   3) Check that is done using the following command: `git config user.name ` or  `git config --list `.
-
+    iii. Check that is done using the following command: `git config user.name ` or  `git config --list `.
 
 
 ## Common terms 
@@ -88,6 +89,7 @@ There are different ways to create a repo. In this section, you’ll learn how t
 3) From this window, you could set the configuration of your new repository. Type a short name (e.g.'myfirstrepo') and choose repository visibility. Also, you can add a tiny description, if you want, or you can do it later on. The last step is to set how you want to initialize this repository. You can do it by adding some of the given suggestions. These suggestions are optional and you could add them when you need them. 
 
 ![Git_3](https://github.com/LofNaDI/Tutorials/blob/main/images/GitHub_3.jpg)
+
 4) Before starting using the command line, you should copy the remote repository SSH or HTTP. It will appear after you create the repository.
 
 ![copy_ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_3.2.jpg)
@@ -106,11 +108,18 @@ There are different ways to create a repo. In this section, you’ll learn how t
 
 ![push](https://github.com/LofNaDI/Tutorials/blob/main/images/repo_7.jpg)
 
-## GitHub diagram: workflow and commonly used commands  
+## GitHub Flow
 
-![diagram](https://res.cloudinary.com/practicaldev/image/fetch/s--M_fHUEqA--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/128hsgntnsu9bww0y8sz.png)
+  1. Once, you have created a repo it´s recommended to **create a branch** on that. By doing this, you'll create a workspace where you could modify your project and commit changes, on this branch, without affecting the default branch. Your collaborators will take the chance to review your work before committing changes on the default branch. To create a branch, navigate to **the repository's main page**. Click on **the branch button**, type a new branch name, and finally, select **create a branch**.
 
-**Figure 1**: shows a simple project workflow and the commands that help you move from one step to the next using Git and GitHub. Figure extracted from https://dev.to/mollynem/git-github--workflow-fundamentals-5496
+  2. Pull request is an action to **ask collaborators** for feedback on your changes. When you create a pull request you should include **a summary** of the changes and **what problem** they solve. Also if your pull request addresses an issue, **link the issue**. More information about this topic [here](https://docs.github.com/es/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
+
+  3. **Address review comments** to let the reviewers leave questions or suggestions. They could do that on the whole pull request or to specific lines. This will allow you to continue committing and pushing changes in response.  
+
+  4. When you are done and your pull request approved you could **merge** all the pushed modifications so that your changes will appear on the default branch. Consider that by setting branch protection you'll specify requirements which branch has to meet before merging. 
+
+  5. Once you have merged your pull request then you could **delete your branch** because the objective was completed. 
+
 
 ## Fork
 

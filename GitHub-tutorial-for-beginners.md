@@ -25,11 +25,11 @@ Saving your project with GitHub you’ll **store your projects** in a web browse
 
  4) Create and add an **SSH Key**. 
   
-    i. To create it open Git Bash and follow the example.
+    i. To create it, open Git Bash and follow the example.
 
 ![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto.jpg)
 
-    ii. Finally to add it, go to your GitHub account and open the settings section. Click on SSH and GPG keys
+    ii. Finally to add it, go to your GitHub account and open the settings section. Click on SSH and GPG keys, then follow the next steps.
 
 ![ssh](https://github.com/LofNaDI/Tutorials/blob/main/images/ssh_tuto1.jpg)
 

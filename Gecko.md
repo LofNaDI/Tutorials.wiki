@@ -1,3 +1,37 @@
+# GECKO por conexión RDP (Remote Desktop Protocol)
+
+Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
+
+## Instalar KRDC
+
+Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los sistemas operativos. Existen otros progrmas para este fin que funcionan de forma similar. Si sabes usar uno, sabes usarlos todos. Para instalarlo:
+
+* Linux (Ubuntu): Podemos buscarlo en la app-store preinstalada por defecto _Ubuntu Software_ e instalarlo. También podemos hacerlo a través de la Terminal con el comando `sudo apt-get update` seguido del comando `sudo apt install krdc`. Ya deberíamos tenerlo en nuestra lista de aplicaciones. (Nota: Es posible que el icono no se muestre correctamente y aparezca el icono por defecto de aplicaciones. No es problema, el programa funciona bien igualmente.)
+* Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
+* MacOS: Similar a Linux o Windows.
+
+##  Entrar a Gecko
+
+Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
+
+[[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]
+
+En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_usuario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en Gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
+
+[[https://github.com/LofNaDI/Tutorials/blob/main/images/cuadro_opciones.png]]
+
+Nos aseguramos de tener la **distribución de teclado** en español. Podemos dejar el resto de configuraciones como vienen. Aceptamos, introducimos la contraseña de Gecko y entraremos a nuestro Escritorio Remoto. Si no funciona, debemos estar seguros de encontrarnos en la red de la UPV o en la VPN de la UPV, al igual que pasaba con la conexión SSH. Una vez dentro podemos manejar el ordenador con normalidad. 
+
+## Usar KRDC
+
+El uso es como el de un ordenador normal.
+
+**Para dejar programas corriendo sin tener que estar conectados, tan solo debemos cerrar la aplicación KRDC sin cerrar la sesión. Así, la próxima vez que entremos lo tendremos todo tal cuál lo dejamos.**
+
+**Es importante recordar que cuando no dejemos ningún programa abierto en Gecko debemos cerrar la sesión para desconectarnos. De esta manera se podrá realizar un mejor mantenimiento del sistema.**
+
+***
+
 # GECKO por conexión SSH
 
 ## Conectarse
@@ -42,7 +76,7 @@ Hecho esto ya tenemos Conda disponible
 
 ### 3. Iniciar Conda y crear un entorno:
 
-Ahora, lo más conveniente es activar Conda para crear nuestro propio entorno de trabajo acorde a nuestras necesidades o para utilizar un entorno ya existente creado por otro usuario. Lo primero será usar el comando `conda init` en nuestro directorio personal. Hecho esto, nos pedirá que reiniciemos la conexión. Usamos el comando `logout` y nos reconectamos de nuevo. Ahora, en la terminal, aparecerá el texto *(base)* a la izquierda de nuestro ususario. Esto significa que estamos en el entorno por defecto de Conda. Éste contiene los paquetes básicos por defecto y es importante que **no realicemos cambios en (base)**. Cada vez que entremos a Gecko a partir de ahora siempre estará activado.
+Ahora, lo más conveniente es activar Conda para crear nuestro propio entorno de trabajo acorde a nuestras necesidades o para utilizar un entorno ya existente creado por otro usuario. Lo primero será usar el comando `conda init` en nuestro directorio personal. Hecho esto, nos pedirá que reiniciemos la conexión. Usamos el comando `logout` y nos reconectamos de nuevo. Ahora, en la terminal, aparecerá el texto *(base)* a la izquierda de nuestro usuario. Esto significa que estamos en el entorno por defecto de Conda. Éste contiene los paquetes básicos por defecto y es importante que **no realicemos cambios en (base)**. Cada vez que entremos a Gecko a partir de ahora siempre estará activado.
 
 Para crear nuestro propio entorno, conviene duplicar *(base)*, de modo que tengamos los paquetes básicos ya instalados. Usamos el comando `conda create -p /home/miniconda/miniconda3/envs/nombre\_del\_entorno --clone base`. Si usamos el comando `conda env list` veremos los entornos disponibles, incluido el que acabamos de crear. Para cambiar de entorno usamos `conda activate nombre\_del\_entorno`.
 
@@ -60,37 +94,3 @@ Para iniciar una sesión utilizamos el comando `tmux`. Abajo nos aparecerán las
 Para desconectarnos de Gecko sin que se detengan los programas lanzados en _tmux_, pulsamos las teclas *Ctrl+B*, soltamos, y pulsamos _D_. Esto dejará la sesión de _tmux_ corriendo incluso cuando cortemos la conexión SSH. Para recuperar la sesión la próxima vez que entremos, usamos el comando `tmux attach`.
 
 Para profundizar más en este programa: https://github.com/tmux/tmux/wiki
-
-***
-
-# GECKO por conexión RDP (Remote Desktop Protocol)
-
-Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
-
-## Instalar KRDC
-
-Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los sistemas operativos. Existen otros progrmas para este fin que funcionan de forma similar. Si sabes usar uno, sabes usarlos todos. Para instalarlo:
-
-* Linux (Ubuntu): Podemos buscarlo en la app-store preinstalada por defecto _Ubuntu Software_ e instalarlo. También podemos hacerlo a través de la Terminal con el comando `sudo apt-get update` seguido del comando `sudo apt install krdc`. Ya deberíamos tenerlo en nuestra lista de aplicaciones. (Nota: Es posible que el icono no se muestre correctamente y aparezca el icono por defecto de aplicaciones. No es problema, el programa funciona bien igualmente.)
-* Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
-* MacOS: Similar a Linux o Windows.
-
-##  Entrar a Gecko
-
-Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
-
-[[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]
-
-En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_ususario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en Gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
-
-[[https://github.com/LofNaDI/Tutorials/blob/main/images/cuadro_opciones.png]]
-
-Nos aseguramos de tener la **distribución de teclado** en español. Podemos dejar el resto de configuraciones como vienen. Aceptamos, introducimos la contraseña de Gecko y entraremos a nuestro Escritorio Remoto. Si no funciona, debemos estar seguros de encontrarnos en la red de la UPV o en la VPN de la UPV, al igual que pasaba con la conexión SSH. Una vez dentro podemos manejar el ordenador con normalidad. 
-
-## Usar KRDC
-
-El uso es como el de un ordenador normal.
-
-**Para dejar programas corriendo sin tener que estar conectados, tan solo debemos cerrar la aplicación KRDC sin cerrar la sesión. Así, la próxima vez que entremos lo tendremos todo tal cuál lo dejamos.**
-
-**Es importante recordar que cuando no dejemos ningún programa abierto en Gecko debemos cerrar la sesión para desconectarnos. De esta manera se podrá realizar un mejor mantenimiento del sistema.**

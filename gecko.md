@@ -1,6 +1,6 @@
-# GECKO por conexión RDP (Remote Desktop Protocol)
+# Acceso a gecko por conexión RDP (Remote Desktop Protocol)
 
-Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a Gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en Gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
+Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
 
 ## Instalar KRDC
 
@@ -10,13 +10,13 @@ Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los 
 * Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
 * MacOS: Similar a Linux o Windows.
 
-##  Entrar a Gecko
+##  Acceder a gecko
 
 Al abrir el programa, nos encontraremos una interfaz gráfica muy sencilla:
 
 [[https://github.com/LofNaDI/Tutorials/blob/main/images/KRDC.png]]
 
-En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_usuario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en Gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
+En el apartado _Connect to / Conectar a_, seleccionamos la opción **rdp**. A la derecha, escribimos **_usuario_@gecko.gnd.upv.es:3389**, donde _usuario_ será el nombre que tengamos asignado en gecko. Pulsamos `Enter` y nos aparecerá el siguiente cuadro de opciones:
 
 [[https://github.com/LofNaDI/Tutorials/blob/main/images/cuadro_opciones.png]]
 
@@ -28,11 +28,11 @@ El uso es como el de un ordenador normal.
 
 **Para dejar programas corriendo sin tener que estar conectados, tan solo debemos cerrar la aplicación KRDC sin cerrar la sesión. Así, la próxima vez que entremos lo tendremos todo tal cuál lo dejamos.**
 
-**Es importante recordar que cuando no dejemos ningún programa abierto en Gecko debemos cerrar la sesión para desconectarnos. De esta manera se podrá realizar un mejor mantenimiento del sistema.**
+**Es importante recordar que cuando no dejemos ningún programa abierto en gecko debemos cerrar la sesión para desconectarnos. De esta manera se podrá realizar un mejor mantenimiento del sistema.**
 
 ***
 
-# GECKO por conexión SSH
+# Acceso a gecko por conexión SSH
 
 ## Conectarse
 
@@ -41,15 +41,15 @@ Lo primero que ncesitamos es tener una ruta de acceso. Para ello tenemos dos opc
  1. Estar en un ordenador interno de la UPV.
  2. Conectarnos a la VPN (Virtual Private Network) de la UPV. En este enlace están las instrucciones para hacerlo en diferentes sistemas operativos https://www.upv.es/contenidos/INFOACCESO/infoweb/infoacceso/dat/697481normalc.html
 
-Cumplidos uno de estos dos requisitos, procedemos a establecer la conexión. La conexión a Gecko se realiza mediante el protocolo SSH. La forma de hacerlo varía según el sistema operativo que estemos usando:
+Cumplidos uno de estos dos requisitos, procedemos a establecer la conexión. La conexión a gecko se realiza mediante el protocolo SSH. La forma de hacerlo varía según el sistema operativo que estemos usando:
 
-- Linux: Ya que Gecko opera con Linux, este sistema operativo ofrece la forma más sencilla de conectarse. Tan solo tenemos que abrir una Terminal de comando y escribir: `ssh usuario@gecko.gnd.upv.es`. A continuación nos pedirá nuestra contraseña. Cuando la tecleemos no aparecerá nada en pantalla, pero se estará escribiendo. Pulsamos Intro y estaremos dentro.
+- Linux: Ya que gecko opera con Linux, este sistema operativo ofrece la forma más sencilla de conectarse. Tan solo tenemos que abrir una Terminal de comando y escribir: `ssh usuario@gecko.gnd.upv.es`. A continuación nos pedirá nuestra contraseña. Cuando la tecleemos no aparecerá nada en pantalla, pero se estará escribiendo. Pulsamos Intro y estaremos dentro.
 
 - Windows: El programa **Putty** se utiliza para conectarse a través de protocolos SSH. Visitar su web para aprender a instalarlo y usarlo. https://www.putty.org/ 
 
 - Mac: La conexión se establece de la misma forma que con Linux.
 
-## Familiarización con Gecko
+## Familiarización con gecko
 
 El protocolo SSH nos permite manejar la máquina remota a través de comandos de Linux. Por ello, es importante familiarizarnos con los más esenciales. Aquí dejo un enlace para empezar con esta tarea: https://www.hostinger.es/tutoriales/linux-comandos. Esta otra web contiene un tutorial que cubre de forma muy educativa los principios básicos: https://www.digitalocean.com/community/tutorial_series/getting-started-with-linux
 
@@ -91,6 +91,6 @@ Normalmente las estaciones de tabajo como Gecko se utilizan para correr programa
 
 Para iniciar una sesión utilizamos el comando `tmux`. Abajo nos aparecerán las sesiones que tenemos activas. Podemos abrir más, pulsamos *Ctrl+B*, lo soltamos y pulsamos la tecla _C_. Ahora podemos lanzar cualquier programa. Por ejemplo, podemos lanzar un script de Python _prueba.py_, pidiendo que el output se guarde en el fichero _prueba.out_, y que se ejecute en segundo plano por si queremos lanzar más programas en una misma sesión. El comando sería: `python prueba.py &>prueba.out &`. Utilizando el comando `jobs` podemos ver que se está ejecutando.
 
-Para desconectarnos de Gecko sin que se detengan los programas lanzados en _tmux_, pulsamos las teclas *Ctrl+B*, soltamos, y pulsamos _D_. Esto dejará la sesión de _tmux_ corriendo incluso cuando cortemos la conexión SSH. Para recuperar la sesión la próxima vez que entremos, usamos el comando `tmux attach`.
+Para desconectarnos de gecko sin que se detengan los programas lanzados en _tmux_, pulsamos las teclas *Ctrl+B*, soltamos, y pulsamos _D_. Esto dejará la sesión de _tmux_ corriendo incluso cuando cortemos la conexión SSH. Para recuperar la sesión la próxima vez que entremos, usamos el comando `tmux attach`.
 
 Para profundizar más en este programa: https://github.com/tmux/tmux/wiki

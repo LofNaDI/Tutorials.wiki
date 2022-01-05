@@ -1,14 +1,14 @@
-# Acceso a gecko por conexión RDP (Remote Desktop Protocol)
+# Acceso a gecko por conexión RDP (Remote Desktop Protocol, protocolo de Microsoft)
 
-Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a gecko a través de una interfaz gráfica conocida por todos: el Escritorio. Es decir, nos permite trabajar en gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de una VPN.
+Este protocolo, a diferencia del protocolo SSH, nor permite conectarnos a gecko a través de una interfaz gráfica conocida por todos: el Escritorio y es similar a VNC. Es decir, nos permite trabajar en gecko tal cual lo hacemos en nuestro ordenador habitual. Vamos a ver cómo usarlo. Para este protocolo también es necesario estar en la red de la UPV o conectarse a ella a través de la VPN de la UPV.
 
-## Instalar KRDC
+## Instalar KRDC (GNU Linux) o ‎Microsoft Remote Desktop (macOS)
 
-Para conectarnos necesitamos instalar el programa KRDC, disponible en todos los sistemas operativos. Existen otros progrmas para este fin que funcionan de forma similar. Si sabes usar uno, sabes usarlos todos. Para instalarlo:
+En Windows el protocolo está (o debiera estar) por defecto, pero para conectarnos desde otros sistemas operativos necesitaremos instalar por ejemplo KRDC (GNU Linux) o ‎Microsoft Remote Desktop (macOS).
 
-* Linux (Ubuntu): Podemos buscarlo en la app-store preinstalada por defecto _Ubuntu Software_ e instalarlo. También podemos hacerlo a través de la Terminal con el comando `sudo apt-get update` seguido del comando `sudo apt install krdc`. Ya deberíamos tenerlo en nuestra lista de aplicaciones. (Nota: Es posible que el icono no se muestre correctamente y aparezca el icono por defecto de aplicaciones. No es problema, el programa funciona bien igualmente.)
-* Windows: Simplemente descargar el ejecutable _.exe_ de la web oficial de KRDC y ejecutarlo. Seguir los pasos de instalación y listo.
-* MacOS: Similar a Linux o Windows.
+* Como instalar KRDC en Debian, Ubuntu y derivados: Podemos buscarlo en la app-store preinstalada por defecto, por ejemplo, _Ubuntu Software_, e instalarlo. También podemos hacerlo a través de la Terminal con el comando `sudo apt install krdc`.
+
+* Como instalar ‎Microsoft Remote Desktop en macOS: Lo podemos encontrar en la [Mac App Store](https://apps.apple.com/us/app/microsoft-remote-desktop/id1295203466?mt=12)
 
 ##  Acceder a gecko
 

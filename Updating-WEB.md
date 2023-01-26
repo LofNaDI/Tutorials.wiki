@@ -18,7 +18,7 @@ Finally, I should let you know about the fact that the **_index.md** has a speci
 
 #### Checking changes on local-host: Before update.
 
-Before update the web, please make sure that all the changes have already been done correctly. To do so, first, we'll simulate the modifications on a local-host. Once you'll open your **cmd** and go through to the website repository. Then, introduce the following commands.  
+Before update the web, please make sure that all the changes have already been done correctly. To do so, first, we'll simulate the modifications on a local-host. Once you open your **cmd** and go through it to the website repository then, introduce the following commands.  
 
 
 `hugo server;` 
@@ -32,7 +32,7 @@ Before update the web, please make sure that all the changes have already been d
 This command will give you a feedback which have a local-port direction as **http://localhost:1313/**. Open that link address on your browser. Then, read and check carefully all the modifications. 
 
 Repeat this process as much as you'll need until get your best.
-**TIP**: To introduce new changes is NOT necessary stop your local-host, just save the new modification on your **_index.md** file and open your browser where you've already opened the local-host. Check again and work on it untill you get what you want.
+**TIP**: To introduce new changes is NOT necessary stop your local-host, just save the new modification on your **_index.md** file and open your browser where you've already opened the local-host. Check again and work on it until you get what you want.
 
 
 #### Update the remote web repository
@@ -59,6 +59,50 @@ Check if the remote repository have already been up to date.
 
 `web_compiler;` 
 
+`git status`
+
+Once you have done the compilation of your changes, you should get a GitHub message seeing that you've **modified the public folder although you haven't already done anything in that folder that's cause' public's folder is where the compiler make his job. Pay attention on the GitHub message, it have to say something as modified: public/**(modified content)**.
+So now, what we have to do is update the remote repository with those compiler files. 
+
+#### Public folder up-date.
+
+In order to add our compilation files to the remote repository, you should go to public's folder (project0/LofNaDI.Wowchemy/public/). 
+There commit all the new changes.
+
+`git add *`
+
+`git commit -m 'comment'`
+
+`git push`
+
+After you have done that then you go back to the main web's folder (project0/LofNaDI.Wowchemy/)
+
+`git status`
+
+You should get a very similar message from GitHub but in this case it'll say something as "new commits" rather than "modified contents" as I told you above.
+
+Finally, add all the new committed changes to the remote repository using the usual commands.
+
+`git add *`
+
+`git commit -m 'comment'`
+
+`git push`
+
+Let's check if it was done: https://lofnadi.github.io/
+
+
+
+#### Any doubts?
+
+Do I miss something? Let me know. 
+I hope this tutorial would be helpful. 
+
+Best,
+
+Silvia Ph.D candidate. 
+
+email: silvileo@upv.es
 
 
 
